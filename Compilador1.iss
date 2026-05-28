@@ -20,7 +20,7 @@ WizardStyle=modern
 PrivilegesRequired=lowest
 DisableProgramGroupPage=yes
 
-; Opcional si luego haces logo.ico
+; Opcional si luego se hace logo
 ; SetupIconFile=logo.ico
 
 [Languages]
